@@ -12,6 +12,9 @@
             background: linear-gradient(135deg, rgba(76, 29, 149, 0.8), rgba(15, 23, 42, 0.98)), 
                         url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;
         }
+        .party-glow {
+            box-shadow: 0 0 40px -5px rgba(236, 72, 153, 0.25);
+        }
     </style>
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-pink-500 selection:text-white">
@@ -74,8 +77,124 @@
             </div>
         </section>
 
+        <!-- Events Section -->
+        <section id="events" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight uppercase">The Parties We Rock</h2>
+                <p class="text-slate-400 mt-2 text-sm sm:text-lg">No dull moments. No empty floors. Just pure celebration.</p>
+                <div class="w-16 h-1 bg-gradient-to-r from-pink-500 to-amber-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl hover:border-pink-500/50 transition duration-300">
+                    <div class="w-12 h-12 bg-pink-500/10 text-pink-400 rounded-full flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-champagne-glasses"></i></div>
+                    <h3 class="text-xl font-extrabold text-white mb-2">Weddings</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Elegant grand introductions mixed seamlessly with high-intensity music sets for an all-night celebration.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl hover:border-pink-500/50 transition duration-300">
+                    <div class="w-12 h-12 bg-purple-500/10 text-purple-400 rounded-full flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-music"></i></div>
+                    <h3 class="text-xl font-extrabold text-white mb-2">Sweet 16s</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Nightclub-style sound, stunning custom intelligent lighting options, and the exact radio-clean mixes crowds love.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl hover:border-pink-500/50 transition duration-300">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-400 rounded-full flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-microphone-lines"></i></div>
+                    <h3 class="text-xl font-extrabold text-white mb-2">Corporate Galas</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Polished, highly professional emcee direction blended cleanly with perfect room acoustics for speech clarity.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl hover:border-pink-500/50 transition duration-300">
+                    <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-full flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-icons"></i></div>
+                    <h3 class="text-xl font-extrabold text-white mb-2">Private Bashes</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Anniversaries, backyards, or reunions. We read the room layout live to adjust throwbacks and hits instantly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESTORED: Service Area Locations Grid Section -->
+        <section class="bg-slate-900 border-y border-slate-800 py-16 sm:py-20 party-glow relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:items-center">
+                    <div class="lg:col-span-1">
+                        <span class="text-xs font-black uppercase tracking-widest text-amber-400">Everywhere in the Garden State</span>
+                        <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight mt-1 uppercase">Where We Bring The Party</h2>
+                        <p class="text-slate-400 mt-3 text-sm sm:text-base leading-relaxed">
+                            We are fully insured mobile entertainment specialists traveling with complete sound rigs, backups, and premium setups direct to your chosen venue.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-slate-950 p-4 rounded-xl border-l-4 border-pink-500">
+                            <h4 class="font-bold text-white text-base">South Jersey</h4>
+                            <p class="text-xs text-slate-400 mt-1">Camden, Gloucester, Burlington, Atlantic & Cape May Counties</p>
+                        </div>
+                        <div class="bg-slate-950 p-4 rounded-xl border-l-4 border-purple-500">
+                            <h4 class="font-bold text-white text-base">Central Jersey</h4>
+                            <p class="text-xs text-slate-400 mt-1">Monmouth, Ocean, Mercer & Middlesex Counties</p>
+                        </div>
+                        <div class="bg-slate-950 p-4 rounded-xl border-l-4 border-amber-500">
+                            <h4 class="font-bold text-white text-base">North Jersey</h4>
+                            <p class="text-xs text-slate-400 mt-1">Bergen, Hudson, Essex & Morris Locations</p>
+                        </div>
+                        <div class="bg-slate-950 p-4 rounded-xl border-l-4 border-blue-500">
+                            <h4 class="font-bold text-white text-base">Tri-State</h4>
+                            <p class="text-xs text-slate-400 mt-1">Greater Philadelphia and surrounding border regions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW ADDITION: High-Energy Reviews & Testimonials Section -->
+        <section class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-black uppercase tracking-widest text-pink-500">Real Feedback</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight uppercase mt-1">What the Crowds Say</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex text-amber-400 gap-1 mb-4 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed italic">"Absolute Entertainment completely packed our wedding dance floor from the first song until the final breakdown. The transition timing was flawless and the club lighting set up was unreal!"</p>
+                    </div>
+                    <div class="mt-6 border-t border-slate-800/80 pt-4">
+                        <h4 class="text-white font-bold text-sm">Jessica & Mark R.</h4>
+                        <p class="text-[10px] text-pink-400 font-bold uppercase tracking-wider mt-0.5">Wedding Banquet Hall Celebration</p>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex text-amber-400 gap-1 mb-4 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed italic">"We booked them for our community outdoor movie night package and the setup blew everyone away. The inflatable screen was enormous and the sound was crisp and professional."</p>
+                    </div>
+                    <div class="mt-6 border-t border-slate-800/80 pt-4">
+                        <h4 class="text-white font-bold text-sm">Dave T. (Town Coordinator)</h4>
+                        <p class="text-[10px] text-purple-400 font-bold uppercase tracking-wider mt-0.5">Outdoor Movie Night Package</p>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex text-amber-400 gap-1 mb-4 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed italic">"My daughter's Sweet 16 felt exactly like a high-end club. Radio-clean edits of all the songs her friends wanted to hear, plus amazing custom monograms projected on the floor."</p>
+                    </div>
+                    <div class="mt-6 border-t border-slate-800/80 pt-4">
+                        <h4 class="text-white font-bold text-sm">Maria L.</h4>
+                        <p class="text-[10px] text-amber-400 font-bold uppercase tracking-wider mt-0.5">Sweet 16 Dance Event</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Dynamic Page Grid Route Blocks -->
-        <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="bg-gradient-to-br from-slate-900 to-purple-950/40 p-8 rounded-2xl border border-purple-500/10 flex flex-col justify-between">
                     <div>
@@ -98,6 +217,17 @@
                         See Preferred Vendors &rarr;
                     </a>
                 </div>
+            </div>
+        </section>
+
+        <!-- Massive Closing Callout Section -->
+        <section class="bg-gradient-to-r from-pink-600 via-purple-600 to-amber-500 py-12 sm:py-16 text-center text-slate-950 font-black px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-2xl sm:text-4xl uppercase tracking-tighter mb-3">Let's Build Your Perfect Playlist</h2>
+                <p class="text-sm sm:text-lg font-bold mb-6 opacity-95 max-w-md mx-auto text-slate-900">Reach out today to connect directly with your event DJ and lock in your date.</p>
+                <button onclick="toggleContactModal()" class="w-full sm:w-auto bg-slate-950 hover:bg-slate-900 text-white font-black text-base sm:text-lg px-8 py-4 sm:px-10 sm:py-5 rounded-full shadow-2xl transition transform active:scale-95 uppercase tracking-wider">
+                    Secure Your Party Now &rarr;
+                </button>
             </div>
         </section>
     </main>
