@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Event Enhancements & Outdoor Movies | Absolute Entertainment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+    <!-- Shared Top Header -->
+    <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-pink-500/20 shadow-xl">
+        <div class="max-w-7xl mx-auto px-3 sm:px-4 h-20 flex items-center justify-between gap-1.5">
+            <a href="index.html" class="flex flex-col shrink-0">
+                <span class="text-lg sm:text-2xl font-black tracking-tighter text-white uppercase bg-gradient-to-r from-pink-500 to-amber-400 bg-clip-text text-transparent">Absolute</span>
+                <span class="text-[9px] font-black tracking-widest text-slate-400 uppercase -mt-1">ENTERTAINMENT</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6 text-sm font-bold uppercase tracking-wider text-slate-300">
+                <a href="index.html" class="hover:text-pink-400 transition">Home</a>
+                <a href="addons.html" class="text-pink-400 hover:text-white transition">Add-Ons & Movies</a>
+                <a href="vendorlist.html" class="hover:text-pink-400 transition">Preferred Vendors</a>
+            </nav>
+            <div class="flex items-center gap-1.5 sm:gap-4 shrink-0">
+                <a href="tel:1234567890" class="flex items-center justify-center w-9 h-9 rounded-full bg-slate-800 border border-slate-700 text-pink-400 md:w-auto md:h-auto md:bg-slate-950/50 md:px-4 md:py-2 md:rounded-full md:text-sm font-bold md:text-white hover:text-pink-400 transition">
+                    <i class="fa-solid fa-phone text-sm md:mr-2"></i>
+                </a>
+                <button onclick="toggleContactModal()" class="bg-gradient-to-r from-pink-500 to-amber-500 text-slate-950 font-black px-3.5 py-2 sm:px-6 sm:py-2.5 rounded-full text-[11px] sm:text-sm uppercase tracking-wider">
+                    Book Now
+                </button>
+            </div>
+        </div>
+        <div class="md:hidden flex justify-around items-center bg-slate-950 border-t border-slate-800 py-2 text-[10px] uppercase font-black tracking-wider text-slate-400">
+            <a href="index.html" class="hover:text-white">Home</a>
+            <a href="addons.html" class="text-pink-400">Add-Ons</a>
+            <a href="vendorlist.html" class="hover:text-white">Vendors</a>
+        </div>
+    </header>
+
+    <main class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <span class="text-xs font-black uppercase tracking-widest text-amber-400">Next-Level Customizations</span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight uppercase mt-1">Add-On Production Services</h1>
+            <p class="text-slate-400 mt-2 max-w-xl mx-auto text-sm sm:text-base">Go beyond standard sound. Customize your celebration layout with high-definition visual elements and specialty setups.</p>
+        </div>
+
+        <!-- Specialty Layout: Premium Outdoor Movie Packages -->
+        <section class="bg-gradient-to-r from-purple-900/40 to-slate-900 border border-purple-500/20 p-6 sm:p-10 rounded-3xl mb-12 shadow-xl">
+            <div class="max-w-3xl">
+                <span class="inline-block bg-pink-500 text-white font-black uppercase tracking-widest text-[10px] px-3 py-1 rounded-full mb-3"><i class="fa-solid fa-film mr-1"></i> Community Favorite</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight mb-4">Giant Outdoor Movie Experiences</h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                    Turn town fairs, neighborhood block parties, or backyard milestones into full cinematic events. We deliver massive, commercial-grade inflatable movie screens accompanied by ultra-bright 4K projection rigs and crystal-clear outdoor sound arrays.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-slate-800 pt-6">
+                    <div>
+                        <h4 class="font-bold text-white text-sm"><i class="fa-solid fa-expand text-pink-400 mr-1.5"></i> High-Wind Rigs</h4>
+                        <p class="text-xs text-slate-400 mt-1">Sturdy structural tie-downs built safely for major outdoor safety compliance.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-sm"><i class="fa-solid fa-volume-high text-pink-400 mr-1.5"></i> Controlled Audio</h4>
+                        <p class="text-xs text-slate-400 mt-1">Immersive sound throw setup perfectly calibrated so the neighborhood hears the movie, not distortion.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-sm"><i class="fa-solid fa-bolt text-pink-400 mr-1.5"></i> Full Power Supply</h4>
+                        <p class="text-xs text-slate-400 mt-1">We supply ultra-quiet compact generators if your property layout lacks direct outlet lines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- More Event Production Upgrades -->
+        <h2 class="text-xl font-black text-white uppercase tracking-wide border-b border-slate-800 pb-2 mb-6">Lighting & Enhancement Extras</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+                <div class="text-xl text-amber-400 mb-3"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3 class="text-lg font-bold text-white">Intelligent Dance Lighting</h3>
+                <p class="text-slate-400 text-xs mt-2 leading-relaxed">Computer-controlled moving spotlights that seamlessly match event dynamics—shifting instantly from slow romantic dances to upbeat festival tracking.</p>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+                <div class="text-xl text-pink-500 mb-3"><i class="fa-solid fa-font"></i></div>
+                <h3 class="text-lg font-bold text-white">Custom Monograms</h3>
+                <p class="text-slate-400 text-xs mt-2 leading-relaxed">We display high-intensity custom glass monogram projections of names, initials, or corporate branding directly onto dancing surfaces or architectural brickwork.</p>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+                <div class="text-xl text-purple-400 mb-3"><i class="fa-solid fa-cloud"></i></div>
+                <h3 class="text-lg font-bold text-white">Dancing On A Cloud</h3>
+                <p class="text-slate-400 text-xs mt-2 leading-relaxed">Dry-ice effects that carpet the dancefloor with a dense, low-lying cloud look for incredible spotlight photography during introductory numbers.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shared Contact Modal -->
+    <div id="contactModal" class="fixed inset-0 z-50 hidden flex items-end sm:items-center justify-center bg-slate-950/80 backdrop-blur-md">
+        <div class="bg-slate-900 p-8 rounded-t-3xl sm:rounded-3xl max-w-md w-full relative text-center">
+            <button onclick="toggleContactModal()" class="absolute top-4 right-4 text-slate-400 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-black text-white uppercase mb-4">Contact Absolute</h3>
+            <a href="tel:1234567890" class="block w-full bg-pink-500 text-white font-extrabold p-4 rounded-xl mb-3">Call / Text (123) 456-7890</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleContactModal() { document.getElementById('contactModal').classList.toggle('hidden'); }
+    </script>
+</body>
+</html>

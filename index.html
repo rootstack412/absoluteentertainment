@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Absolute Entertainment | Premium NJ DJ & Event Production</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .party-bg {
+            background: linear-gradient(135deg, rgba(76, 29, 149, 0.8), rgba(15, 23, 42, 0.98)), 
+                        url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-pink-500 selection:text-white">
+
+    <!-- Shared Top Header Across All Pages -->
+    <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-pink-500/20 shadow-xl">
+        <div class="max-w-7xl mx-auto px-3 sm:px-4 h-20 flex items-center justify-between gap-1.5">
+            <a href="index.html" class="flex flex-col shrink-0">
+                <span class="text-lg sm:text-2xl font-black tracking-tighter text-white uppercase bg-gradient-to-r from-pink-500 to-amber-400 bg-clip-text text-transparent">Absolute</span>
+                <span class="text-[9px] font-black tracking-widest text-slate-400 uppercase -mt-1">ENTERTAINMENT</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-bold uppercase tracking-wider text-slate-300">
+                <a href="index.html" class="text-pink-400 hover:text-white transition">Home</a>
+                <a href="addons.html" class="hover:text-pink-400 transition">Add-Ons & Movies</a>
+                <a href="vendorlist.html" class="hover:text-pink-400 transition">Preferred Vendors</a>
+            </nav>
+
+            <div class="flex items-center gap-1.5 sm:gap-4 shrink-0">
+                <a href="tel:1234567890" class="flex items-center justify-center w-9 h-9 rounded-full bg-slate-800 border border-slate-700 text-pink-400 md:w-auto md:h-auto md:bg-slate-950/50 md:px-4 md:py-2 md:rounded-full md:text-sm font-bold md:text-white hover:text-pink-400 transition">
+                    <i class="fa-solid fa-phone text-sm md:mr-2"></i>
+                    <span class="hidden md:inline">(123) 456-7890</span>
+                </a>
+                <button onclick="toggleContactModal()" class="bg-gradient-to-r from-pink-500 to-amber-500 hover:from-pink-600 hover:to-amber-600 text-slate-950 font-black px-3.5 py-2 sm:px-6 sm:py-2.5 rounded-full transition transform active:scale-95 shadow-lg shadow-pink-500/20 text-[11px] sm:text-sm uppercase tracking-wider">
+                    Book Now
+                </button>
+            </div>
+        </div>
+        <!-- Quick Sub-Nav Link Strip for Mobile Viewports -->
+        <div class="md:hidden flex justify-around items-center bg-slate-950 border-t border-slate-800 py-2 text-[10px] uppercase font-black tracking-wider text-slate-400">
+            <a href="index.html" class="text-pink-400">Home</a>
+            <a href="addons.html" class="hover:text-white">Add-Ons</a>
+            <a href="vendorlist.html" class="hover:text-white">Vendors</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="party-bg min-h-[60vh] sm:min-h-[75vh] flex items-center justify-center text-center px-4 py-12 sm:py-20">
+            <div class="max-w-3xl mx-auto w-full">
+                <span class="inline-flex items-center gap-1.5 py-1 px-3.5 rounded-full text-[10px] sm:text-xs font-black bg-pink-500 text-white mb-4 sm:mb-6 uppercase tracking-widest shadow-md">
+                    <i class="fa-solid fa-fire-flame-curved"></i> Premium Event DJs
+                </span>
+                <h1 class="text-3xl sm:text-6xl md:text-7xl font-black text-white tracking-tight uppercase leading-tight mb-4">
+                    Packed Dance Floors.<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-pink-400 to-purple-400">Incredible Memories.</span>
+                </h1>
+                <p class="text-base sm:text-xl text-slate-200 max-w-xl mx-auto mb-8 font-medium">
+                    We bring the energy, pristine sound systems, and stunning club lighting to turn your celebration into an unforgettable party.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-3.5 max-w-sm sm:max-w-none mx-auto w-full px-4">
+                    <button onclick="toggleContactModal()" class="w-full sm:w-auto bg-white text-slate-950 hover:bg-amber-400 font-black text-base px-8 py-3.5 rounded-full transition shadow-xl active:scale-95 uppercase tracking-wide">
+                        Let's Talk Events
+                    </button>
+                    <a href="addons.html" class="w-full sm:w-auto bg-slate-950/50 hover:bg-slate-950/70 border border-slate-700 font-bold px-8 py-3.5 rounded-full transition text-center text-sm sm:text-base">
+                        View Enhancements & Movies
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Page Grid Route Blocks -->
+        <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-slate-900 to-purple-950/40 p-8 rounded-2xl border border-purple-500/10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-black tracking-widest text-pink-400 uppercase">Production Upgrades</span>
+                        <h3 class="text-2xl font-black text-white uppercase mt-1 mb-3">Add-Ons & Outdoor Movies</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">From giant inflatable night screens for community movie events to high-definition lighting rigs, custom monograms, and crisp sound setups.</p>
+                    </div>
+                    <a href="addons.html" class="inline-flex items-center gap-2 text-sm font-black text-white bg-pink-500/20 hover:bg-pink-500/30 px-5 py-3 rounded-xl border border-pink-500/30 w-fit transition">
+                        Explore Upgrades &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-gradient-to-br from-slate-900 to-amber-950/20 p-8 rounded-2xl border border-amber-500/10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-black tracking-widest text-amber-400 uppercase">Trusted Network</span>
+                        <h3 class="text-2xl font-black text-white uppercase mt-1 mb-3">Preferred Vendor List</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">We work alongside the best event venues, coordinators, caterers, and photographers in the Tri-State area. View our verified industry partner circle.</p>
+                    </div>
+                    <a href="vendorlist.html" class="inline-flex items-center gap-2 text-sm font-black text-slate-950 bg-amber-400 hover:bg-amber-500 px-5 py-3 rounded-xl w-fit transition">
+                        See Preferred Vendors &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Quick Action Booking Modal -->
+    <div id="contactModal" class="fixed inset-0 z-50 hidden flex items-end sm:items-center justify-center bg-slate-950/80 backdrop-blur-md">
+        <div class="bg-slate-900 border-t sm:border border-pink-500/30 p-6 sm:p-8 rounded-t-3xl sm:rounded-3xl max-w-md w-full shadow-2xl text-center relative">
+            <button onclick="toggleContactModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-xl p-2"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-black text-white uppercase mb-1 mt-2">Book Your Event</h3>
+            <p class="text-slate-400 text-xs mb-6">Connect with Absolute Entertainment instantly:</p>
+            <div class="space-y-3">
+                <a href="tel:1234567890" class="flex items-center justify-center gap-3 bg-gradient-to-r from-pink-500 to-pink-600 text-white font-extrabold p-4 rounded-xl shadow-lg"><i class="fa-solid fa-phone"></i> Call / Text (123) 456-7890</a>
+                <a href="mailto:info@absoluteentertainmentnj.com" class="flex items-center justify-center gap-3 bg-slate-800 text-white font-extrabold p-4 rounded-xl border border-slate-700"><i class="fa-solid fa-envelope"></i> Email Our Event Team</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-6 text-center text-xs text-slate-500">
+        <p>&copy; 2026 Absolute Entertainment NJ. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function toggleContactModal() { document.getElementById('contactModal').classList.toggle('hidden'); }
+    </script>
+</body>
+</html>
